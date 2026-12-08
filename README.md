@@ -1,11 +1,11 @@
-# Página de Links · Rafaela Rodrigues
+# Página Pessoal · Rafaela Rodrigues
 
-Página pessoal mobile-first para o link da bio de **Rafaela Rodrigues** (`@rafaelarodrigues.tech`), publicada via GitHub Pages.
+Microsite mobile-first para o link da bio de **Rafaela Rodrigues** (`@rafaelarodrigues.tech`), publicado via GitHub Pages.
 
-## Links incluídos
+## O que reúne
 
 - Portfólio · Dados, Processos e IA (PDF)
 - Portfólio · Instagram para Marcas (PDF)
 - GitHub · Código e Web Apps
 - LinkedIn
-- WhatsApp
+- Método em 3 passos e WhatsApp direto
